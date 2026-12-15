@@ -68,7 +68,7 @@ Antes de ejecutar las consultas analíticas, se realizó una auditoría de integ
 Para correr el proyecto, necesitamos ejecutar primero el archivo 'estructura.sql' en dbeaver, y una vez realizado podremos ejecutar el archivo 'analisis.sql' con las consultas.
 
 ```text
-├── estructura.sql   # Scripts de creación/verificación de tablas, tipos de datos y auditoría de nulos
-├── analisis.sql     # Consultas exploratorias comentadas (JOINs, GROUP BY, CTEs, COALESCE y RANK)
-└── README.md    # Documentación del caso de negocio, metodología e interpretación de resultados
+├── estructura.sql   # Scripts de creación de tablas e insercion de datos.
+├── analisis.sql     # Limpieza de tipos de datos, auditoría de nulos y consultas exploratorias comentadas (JOINs, GROUP BY, CTEs, COALESCE y RANK)
+└── README.md    # Documentación del caso de negocio, metodología e interpretación de resultados.
 
